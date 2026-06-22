@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electro Appliance Store</title>
+     <link rel="stylesheet" href="../assets/CSS/card3.css">
+     <link rel="stylesheet" href="../assets/CSS/style.css">
+    <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+
+     <style>
+/* Header */
+.container-fluid{
+    background:#fff;
+}
+
+/* Logo */
+.logo-img{
+    width:150px;
+   margin-right: 66px;
+    height:auto;
+}
+
+.logo-text h1{
+    margin:0;
+    font-size:28px;
+    font-weight:600;
+    color:#222;
+}
+
+.logo-text p{
+    margin:0;
+    font-size:13px;
+    color:#777;
+    font-weight:500;
+}
+
+/* Search */
+.search-wrapper{
+    border:2px solid #eee;
+    border-radius:50px;
+    background:#fff;
+    padding:8px 15px;
+}
+
+.search-wrapper input{
+    font-size:15px;
+    background:transparent;
+}
+
+/* Icons */
+.header-icons{
+    align-items:center;
+}
+
+.icon-box{
+    width:50px;
+    height:50px;
+    border:1px solid #ddd;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.icon-box:hover{
+    background:#ff6600;
+    color:#fff;
+    border-color:#ff6600;
+}
+
+.icon-box i{
+    font-size:18px;
+}
+
+/* Tablet */
+@media (max-width:991px){
+
+    .logo-text h1{
+        font-size:24px;
+    }
+
+    .logo-img{
+        max-width:100px;
+    }
+}
+
+/* Mobile */
+@media (max-width:767px){
+
+    .logo-img{
+        max-width:80px;
+        margin:auto;
+        display:block;
+    }
+
+    .logo-text{
+        text-align:left;
+    }
+
+    .logo-text h1{
+        font-size:20px;
+    }
+
+    .logo-text p{
+        font-size:11px;
+    }
+
+    .search-wrapper{
+        margin-top:10px;
+    }
+
+    .header-icons{
+        margin-top:15px;
+        justify-content:center !important;
+    }
+
+    .icon-box{
+        width:42px;
+        height:42px;
+    }
+
+    .icon-box i{
+        font-size:16px;
+    }
+}
+
+/* Extra Small Devices */
+@media (max-width:480px){
+
+    .logo-text h1{
+        font-size:18px;
+    }
+
+    .logo-text p{
+        font-size:10px;
+    }
+
+    .search-wrapper input{
+        font-size:13px;
+    }
+}
+ </style>
+</head>
+<body>
+
+ <!-- Top Header Start -->
+
+<div class="container-fluid py-3">
+    <div class="row align-items-center">
+
+        <!-- Logo Section -->
+        <div class="col-12 col-md-3 mb-3 mb-md-0">
+            <div class="row align-items-center text-center text-md-start">
+
+                <div class="col-10 col-md-10">
+                    <img  src="../images/logo 4.png"
+                         alt="Logo"
+                         class="img-fluid logo-img logo-icon">
+                </div>
+
+                
+
+            </div>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="col-12 col-md-6 mb-3 mb-md-0">
+            <div class="search-wrapper">
+                <input type="text"
+                       class="form-control border-0 shadow-none"
+                       placeholder="Search Appliances...">
+            </div>
+        </div>
+
+        <!-- Icons -->
+        <div class="col-12 col-md-3">
+            <div class="header-icons d-flex justify-content-center justify-content-md-end gap-3">
+
+                <div class="icon-box">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+
+                <div class="icon-box">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- Top Header End -->
+
+<!-- NAVBAR Start -->
+
+<div class="container-fluid">
+    <div class="row navbar-section align-items-center">
+
+        <!-- Categories Button -->
+        <div class="col-12 col-md-3 mb-2 mb-md-0">
+            <div class="categories-btn">
+                <i class="fa-solid fa-bars"></i>
+                <span>All Categories</span>
+            </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="col-12 col-md-6 mb-2 mb-md-0">
+            <div class="nav-links">
+               <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="shop.html">Shop</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+
+        <!-- Phone Button -->
+        <div class="col-12 col-md-3">
+            <div class="phone-btn">
+                <i class="fa-solid fa-mobile-screen"></i>
+                +0123 456 7890
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- NAVBAR End -->
+
+<!-- Carousel Start -->
+
+  <div class="container-fluid">
+    <div class="row">
+        <div class="col-md-12 card1">
+            <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="../images/solar.png" class="d-block w-100" style="height: 370px;" alt="..." >
+       <h3 class="mt-5">Power Your Future with Solar Energy</h3>
+     <p class="mt-3">Upgrade to clean and sustainable energy with <br> high-performance solar panels designed for modern homes and businesses.</p>
+    </div>
+  </div>
+</div>
+</div>
+    </div>
+  </div>
+
+  <!-- Carousel End -->
+
+   <!-- Intro Start -->
+   <div class="container">
+    <div class="row">
+        <div class="col-md-1"></div>
+
+        <div class="col-md-10">
+             <h4 class="card2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Experience the next generation of renewable energy with premium solar panel systems &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;built for maximum performance and durability. Designed to provide efficient power in all &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; weather conditions, our solar solutions help reduce energy bills while delivering <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; eco-friendly and dependable electricity for everyday needs</h4>
+        </div>
+        <div class="col-md-1"></div>
+        <div class="row">
+            <div class="col-md-2"></div>
+            <div class="col-md-8">
+                 <div class="card mt-5">
+  <div class="card-body">
+     <img src="../images/quote.png" alt="">
+    <p class="card-text mt-4 ms-2 " style="color: rgb(102, 102, 102); text-align: center;">Power your home with trusted Inverex solar solutions designed for <br> efficiency, durability, and long-term savings.</p>
+    <h2 style="color: rgb(72, 72, 72); text-align: center; margin-bottom: 20px;">Inverex</h2>
+  </div>
+</div>
+            </div>
+            <div class="col-md-2"></div>
+           <p style="text-align: center; margin-top: 20px; color: rgb(78, 78, 78);">Power your home with trusted Inverex solar solutions designed for <br> efficiency, durability, and long-term savings.</p>
+            <h4 class="head1">Our Happy Customers</h4>
+            <h2 class="head2">Best Choice For Every Home</h2>
+        </div>
+    </div>
+   </div>
+  <!-- Intro End -->
+
+    <!-- Card4 Start -->
+  <section>
+     <div class="container">
+    <div class="row mt-5">
+      <div class="col-md-4">
+       <div class="card">
+  <img src="../images/blog5.png" class="card-img-top w-75 ms-5" style="height:225px ;" alt="...">
+  <div class="card-body">
+    <h5 class="card-title" style="color: rgb(230, 124, 19);">Fan</h5>
+    <h3 class="card-title" style="color: rgb(72, 72, 72);">Khurshid</h3>
+    <p class="card-text" style="color: rgb(102, 102, 102);">Khurshid Fans makes strong and reliable fans for homes and offices. Their fans are popular for good performance and durability</p>
+    <a href="card4.html"><button class="cardbtn">More Info</button></a>
+  </div>
+</div>
+      </div>
+      <div class="col-md-4">
+          <div class="card">
+  <img src="../images/blog6.jfif" class="card-img-top w-75 ms-5 mt-4" alt="...">
+  <div class="card-body">
+    <h5 class="card-title" style="color: rgb(230, 124, 19);">Smart TV</h5>
+    <h3 class="card-title" style="color: rgb(72, 72, 72);">Samsung</h3>
+    <p class="card-text" style="color: rgb(102, 102, 102);">A smart TV provides entertainment with internet features and online apps. It allows users to watch videos, movies, and shows easily.</p>
+     <a href="card5.html"><button class="cardbtn">More Info</button></a>
+  </div>
+</div>
+      </div>
+          
+      <div class="col-md-4">
+       <div class="card">
+  <img src="../images/blog7.jfif" class="card-img-top ms-5" style="width: 63%;"  alt="...">
+  <div class="card-body">
+    <h5 class="card-title" style="color: rgb(230, 124, 19);">Solar Panel</h5>
+    <h3 class="card-title" style="color: rgb(72, 72, 72);">Inverex</h3>
+    <p class="card-text" style="color: rgb(102, 102, 102);"> A solar panel converts sunlight into electricity. It saves energy and helps reduce electricity costs.</p>
+     <a href="card6.html"><button class="cardbtn">More Info</button></a>
+  </div>
+
+       
+        
+        
+      
+        
+      </div>
+    </div>
+   </div>
+  </section>
+  <!-- Card4 End -->
+   
+  <!-- Input Start -->
+   <div class="container-fluid">
+    <div class="row mt-5" style="background-color: rgb(250, 250, 250); border: 1px solid  rgb(250, 250, 250);;">
+        <div class="col-md-4">
+         <div class="row">
+          <div class="col-md-4">
+             <h3><i class="fa-brands fa-telegram mt-4 mb-4 ms-3" style="color: rgb(235, 99, 23); font-size: 70px;"></i></h3>
+          </div>
+          <div class="col-md-8">
+            <h3 class="mt-4">Sign Up</h3>
+            <p style="color: rgb(72,72,72);">...and receive %20 coupon for first shopping.</p>
+          </div>
+         </div>
+        </div>
+        <div class="col-md-8">
+           <form>
+          <input type="text" placeholder="Enter your email" class="form-control w-75 mt-5 ms-5" style="height: 50px;">
+         </form>
+        </div>
+        </div>
+        
+        </div>
+
+  <!-- Input End -->
+
+
+
+  
+     <!-- FOOTER LINKS START -->
+
+<footer class="footer-section mt-5">
+
+  <div class="container">
+
+    <!-- TOP CONTACT BOXES -->
+    <div class="row g-4 mb-5">
+
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-box">
+          <div class="icon-circle">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <h3>Address</h3>
+          <p>123 Street New York, USA</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-box">
+          <div class="icon-circle">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <h3>Mail Us</h3>
+          <p>info@example.com</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-box">
+          <div class="icon-circle">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <h3>Telephone</h3>
+          <p>(+012) 3456 7890</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-box">
+          <div class="icon-circle">
+            <i class="fa-solid fa-fire"></i>
+          </div>
+          <h3>Yoursite@ex.com</h3>
+          <p>(+012) 3456 7890</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- FOOTER LINKS -->
+    <div class="row">
+
+      <div class="col-lg-3 mb-4">
+        <h2 class="footer-title">Newsletter</h2>
+
+        <p class="footer-text">
+          Dolor amet sit justo amet elitr clita ipsum elitr est.
+          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        </p>
+
+        <div class="newsletter-box">
+          <input type="email" placeholder="Enter your email">
+          <button>SignUp</button>
+        </div>
+      </div>
+
+      <div class="col-lg-3 mb-4">
+        <h2 class="footer-title">Customer Service</h2>
+
+        <ul class="footer-links">
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Returns</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Order History</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Site Map</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Testimonials</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 mb-4">
+        <h2 class="footer-title">Information</h2>
+
+        <ul class="footer-links">
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Delivery Information</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Privacy Policy</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Terms & Conditions</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Warranty</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 mb-4">
+        <h2 class="footer-title">Extras</h2>
+
+        <ul class="footer-links">
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Brands</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Gift Vouchers</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Affiliates</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Wishlist</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Track Your Order</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="copyright text-center">
+    © Your Site Name, All Rights Reserved
+  </div>
+
+</footer>
+
+<!-- SCROLL TOP -->
+<a href="#" class="scroll-top">
+  <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+      <!-- FOOTER LINKS END -->
+
+     
+
+
+   
+
+
+
+
+
+
+
+
+
+     <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>

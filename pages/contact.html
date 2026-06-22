@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electro Appliance Store</title>
+     <link rel="stylesheet" href="../assets/CSS/contact.css">
+     <link rel="stylesheet" href="../assets/CSS/style.css">
+    <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+  <style>
+/* Header */
+.container-fluid{
+    background:#fff;
+}
+
+/* Logo */
+.logo-img{
+    width:150px;
+   margin-right: 66px;
+    height:auto;
+}
+
+.logo-text h1{
+    margin:0;
+    font-size:28px;
+    font-weight:600;
+    color:#222;
+}
+
+.logo-text p{
+    margin:0;
+    font-size:13px;
+    color:#777;
+    font-weight:500;
+}
+
+/* Search */
+.search-wrapper{
+    border:2px solid #eee;
+    border-radius:50px;
+    background:#fff;
+    padding:8px 15px;
+}
+
+.search-wrapper input{
+    font-size:15px;
+    background:transparent;
+}
+
+/* Icons */
+.header-icons{
+    align-items:center;
+}
+
+.icon-box{
+    width:50px;
+    height:50px;
+    border:1px solid #ddd;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.icon-box:hover{
+    background:#ff6600;
+    color:#fff;
+    border-color:#ff6600;
+}
+
+.icon-box i{
+    font-size:18px;
+}
+
+/* Tablet */
+@media (max-width:991px){
+
+    .logo-text h1{
+        font-size:24px;
+    }
+
+    .logo-img{
+        max-width:100px;
+    }
+}
+
+/* Mobile */
+@media (max-width:767px){
+
+    .logo-img{
+        max-width:80px;
+        margin:auto;
+        display:block;
+    }
+
+    .logo-text{
+        text-align:left;
+    }
+
+    .logo-text h1{
+        font-size:20px;
+    }
+
+    .logo-text p{
+        font-size:11px;
+    }
+
+    .search-wrapper{
+        margin-top:10px;
+    }
+
+    .header-icons{
+        margin-top:15px;
+        justify-content:center !important;
+    }
+
+    .icon-box{
+        width:42px;
+        height:42px;
+    }
+
+    .icon-box i{
+        font-size:16px;
+    }
+}
+
+/* Extra Small Devices */
+@media (max-width:480px){
+
+    .logo-text h1{
+        font-size:18px;
+    }
+
+    .logo-text p{
+        font-size:10px;
+    }
+
+    .search-wrapper input{
+        font-size:13px;
+    }
+}
+ </style>
+</head>
+<body>
+  <!-- Top Header Start -->
+
+<div class="container-fluid py-3">
+    <div class="row align-items-center">
+
+        <!-- Logo Section -->
+        <div class="col-12 col-md-3 mb-3 mb-md-0">
+            <div class="row align-items-center text-center text-md-start">
+
+                <div class="col-10 col-md-10">
+                    <img  src="../images/logo 4.png"
+                         alt="Logo"
+                         class="img-fluid logo-img logo-icon">
+                </div>
+
+                
+
+            </div>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="col-12 col-md-6 mb-3 mb-md-0">
+            <div class="search-wrapper">
+                <input type="text"
+                       class="form-control border-0 shadow-none"
+                       placeholder="Search Appliances...">
+            </div>
+        </div>
+
+        <!-- Icons -->
+        <div class="col-12 col-md-3">
+            <div class="header-icons d-flex justify-content-center justify-content-md-end gap-3">
+
+                <div class="icon-box">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+
+                <div class="icon-box">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- Top Header End -->
+
+<!-- NAVBAR Start -->
+
+<div class="container-fluid">
+    <div class="row navbar-section align-items-center">
+
+        <!-- Categories Button -->
+        <div class="col-12 col-md-3 mb-2 mb-md-0">
+            <div class="categories-btn">
+                <i class="fa-solid fa-bars"></i>
+                <span>All Categories</span>
+            </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="col-12 col-md-6 mb-2 mb-md-0">
+            <div class="nav-links">
+               <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="shop.html">Shop</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+
+        <!-- Phone Button -->
+        <div class="col-12 col-md-3">
+            <div class="phone-btn">
+                <i class="fa-solid fa-mobile-screen"></i>
+                +0123 456 7890
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- NAVBAR End -->
+
+   <!-- Carousel Start -->
+  <div class="container-fluid">
+    <div class="row">
+        <div class="col-md-12">
+            <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="../images/banner1.webp" class="d-block w-100" alt="...">
+    </div>
+  </div>
+</div>
+</div>
+    </div>
+  </div>
+
+  <!-- Carouse End -->
+
+  <!-- Contact Start -->
+   <div class="container">
+    <div class="row contact mt-5">
+        <h3 class="contact1 mt-4">Get in touch</h3>
+        <p class="contact1" style="color:  rgb(72, 72, 72)">We are here for you! how can we help, We are here for you!</p>
+        <div class="col-md-1"></div>
+        <div class="col-md-5 mt-5">
+            <h5 style="color: rgb(242, 139, 0);">Let’s Connect</h5>
+            <h1 style="color:  rgb(72, 72, 72)">Send Your Message</h1>
+            <p class="contact2">The contact form is currently inactive. Get a functional and working contact form with Ajax & PHP in a few minutes. Just copy and paste the files, add a little code and you're done. <span>Download Now</span>.</p>
+            <form class="mt-4">
+                <input type="text" placeholder="Your Name :" class="mt-3 form-control" required>
+                <input type="text" placeholder="Your Email :" class="mt-3 form-control" required>
+                <input type="text" placeholder="Your Phone :" class="mt-3 form-control" required>
+              <input type="text" placeholder="Your Project :" class="mt-3 form-control" required>
+               <textarea placeholder="message :" class=" mt-3 form-control" style="height: 120px;"></textarea>
+               <button class="contact3 mt-4">Send Message</button>
+            </form>
+  
+        </div>
+       
+        <div class="col-md-5 mt-5">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d809299.004769075!2d-73.65588863622247!3d40.964890512261!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1779415334365!5m2!1sen!2s" width="100%" height="585px" style="border-radius:12px; " allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+         <div class="col-md-1"></div>
+    </div>
+    <div class="row contact">
+  
+      <div class="col-md-3 mt-5 contact4">
+        <h2 ><i class="fa-solid fa-location-dot" style="color: rgb(242, 139, 0);"></i></h2>
+        <h5 class="ms-5">Address</h5>
+        <p class="ms-5 mb-5" style="color: rgb(145, 145, 145);">123 Street New York.USA</p>
+      </div>
+      <div class="col-md-3 mt-5 contact4">
+        <h2><i class="fa-solid fa-envelope" style="color: rgb(242, 139, 0);"></i></h2>
+        <h5 class="ms-5">Mail Us</h5>
+        <p class="ms-5" style="color: rgb(145, 145, 145);">info@example.com</p>
+      </div>
+      <div class="col-md-3 mt-5 contact4">
+         <h2 style="margin-left: 105px;"><i class="fa-solid fa-phone" style="color:rgb(242, 139, 0);"></i></h2>
+        <h5 class="ms-3">Telephone</h5>
+        <p class="ms-3" style="color: rgb(145, 145, 145);">(+012) 3456 7890</p>
+      </div>
+      <div class="col-md-3 mt-5 contact4">
+         <h2 style="margin-left: 100px;"><i class="fa-brands fa-firefox-browser" 
+          style="color: rgb(242, 139, 0);"></i></h2>
+        <h5 >Yoursite@ex.com</h5>
+        <p style="color: rgb(145, 145, 145);">(+012) 3456 7890</p>
+      </div>
+     
+    </div>
+   </div>
+  <!-- Contact End -->
+
+    <!-- FOOTER LINKS START -->
+
+<footer class="footer-section">
+
+  <div class="container">
+
+    <!-- TOP CONTACT BOXES -->
+    <div class="row g-4 mb-5">
+
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-box">
+          <div class="icon-circle">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <h3>Address</h3>
+          <p>123 Street New York, USA</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-box">
+          <div class="icon-circle">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <h3>Mail Us</h3>
+          <p>info@example.com</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-box">
+          <div class="icon-circle">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <h3>Telephone</h3>
+          <p>(+012) 3456 7890</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-box">
+          <div class="icon-circle">
+            <i class="fa-solid fa-fire"></i>
+          </div>
+          <h3>Yoursite@ex.com</h3>
+          <p>(+012) 3456 7890</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- FOOTER LINKS -->
+    <div class="row">
+
+      <div class="col-lg-3 mb-4">
+        <h2 class="footer-title">Newsletter</h2>
+
+        <p class="footer-text">
+          Dolor amet sit justo amet elitr clita ipsum elitr est.
+          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        </p>
+
+        <div class="newsletter-box">
+          <input type="email" placeholder="Enter your email">
+          <button>SignUp</button>
+        </div>
+      </div>
+
+      <div class="col-lg-3 mb-4">
+        <h2 class="footer-title">Customer Service</h2>
+
+        <ul class="footer-links">
+          <li><a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
+          <li><a href="about.html"><i class="fa-solid fa-angle-right"></i> About</a></li>
+          <li><a href="shop.html"><i class="fa-solid fa-angle-right"></i> Shop</a></li>
+          <li><a href="blog.html"><i class="fa-solid fa-angle-right"></i> Blog</a></li>
+          <li><a href="home.html"><i class="fa-solid fa-angle-right"></i> home</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 mb-4">
+        <h2 class="footer-title">Information</h2>
+
+        <ul class="footer-links">
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Delivery Information</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Privacy Policy</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Terms & Conditions</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Warranty</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 mb-4">
+        <h2 class="footer-title">Extras</h2>
+
+        <ul class="footer-links">
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Brands</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Gift Vouchers</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Affiliates</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Wishlist</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Track Your Order</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="copyright text-center">
+    © Your Site Name, All Rights Reserved
+  </div>
+
+</footer>
+
+<!-- SCROLL TOP -->
+<a href="#" class="scroll-top">
+  <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+      <!-- FOOTER LINKS END -->
+
+     
+
+
+    
+
+
+
+    <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

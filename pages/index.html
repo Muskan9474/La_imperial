@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electro Appliances Store</title>
+    <link rel="stylesheet" href="../assets/CSS/home.css">
+    <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+
+    
+    <link href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800,900" rel="stylesheet">
+		
+		<link rel="stylesheet" href="../assets/slider/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="../assets/slider/css/owl.theme.default.min.css">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/ionicons/4.5.6/css/ionicons.min.css">
+		<link rel="stylesheet" href="../assets/slider/css/animate.css">
+		<link rel="stylesheet" href="../assets/slider/css/style.css">
+    <link rel="stylesheet" href="../assets/slider/responsive.css">
+ <style>
+         body{
+    background: #f5f7fa;
+}
+
+
+
+
+.container-fluid{
+    background:#fff;
+}
+
+/* Logo */
+.logo-img{
+    width:150px;
+   margin-right: 66px;
+    height:auto;
+}
+
+.logo-text h1{
+    margin:0;
+    font-size:28px;
+    font-weight:600;
+    color:#222;
+}
+
+.logo-text p{
+    margin:0;
+    font-size:13px;
+    color:#777;
+    font-weight:500;
+}
+
+/* Search */
+.search-wrapper{
+    border:2px solid #eee;
+    border-radius:50px;
+    background:#fff;
+    padding:8px 15px;
+}
+
+.search-wrapper input{
+    font-size:15px;
+    background:transparent;
+}
+
+/* Icons */
+.header-icons{
+    align-items:center;
+}
+
+.icon-box{
+    width:50px;
+    height:50px;
+    border:1px solid #ddd;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.icon-box:hover{
+    background:#ff6600;
+    color:#fff;
+    border-color:#ff6600;
+}
+
+.icon-box i{
+    font-size:18px;
+}
+
+/* Tablet */
+@media (max-width:991px){
+
+    .logo-text h1{
+        font-size:24px;
+    }
+
+    .logo-img{
+        max-width:100px;
+    }
+}
+
+/* Mobile */
+@media (max-width:767px){
+
+    .logo-img{
+        max-width:80px;
+        margin:auto;
+        display:block;
+    }
+
+    .logo-text{
+        text-align:left;
+    }
+
+    .logo-text h1{
+        font-size:20px;
+    }
+
+    .logo-text p{
+        font-size:11px;
+    }
+
+    .search-wrapper{
+        margin-top:10px;
+    }
+
+    .header-icons{
+        margin-top:15px;
+        justify-content:center !important;
+    }
+
+    .icon-box{
+        width:42px;
+        height:42px;
+    }
+
+    .icon-box i{
+        font-size:16px;
+    }
+}
+
+/* Extra Small Devices */
+@media (max-width:480px){
+
+    .logo-text h1{
+        font-size:18px;
+    }
+
+    .logo-text p{
+        font-size:10px;
+    }
+
+    .search-wrapper input{
+        font-size:13px;
+    }
+}
+
+.product-img{
+    max-height: 500px;
+    object-fit: contain;
+    transition: 0.4s;
+}
+
+.product-img:hover{
+    transform: scale(1.05);
+}
+
+.qty-btn{
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.minus-btn{
+    background: #ffebee;
+    color: #d50000;
+}
+
+.plus-btn{
+    background: #e8f5e9;
+    color: #00c853;
+}
+
+.qty-btn:hover{
+    transform: scale(1.1);
+}
+
+.cart-btn{
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    background: linear-gradient(135deg,#00c853,#00e676);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cart-btn:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,200,83,0.3);
+}
+    </style>
+
+</head>
+<body>
+    <!-- Top Header Start -->
+
+<div class="container-fluid py-3">
+    <div class="row align-items-center">
+
+        <!-- Logo Section -->
+        <div class="col-12 col-md-3 mb-3 mb-md-0">
+            <div class="row align-items-center text-center text-md-start">
+
+                <div class="col-10 col-md-10">
+                    <img  src="../images/logo 4.png"
+                         alt="Logo"
+                         class="img-fluid logo-img logo-icon">
+                </div>
+
+                
+
+            </div>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="col-12 col-md-6 mb-3 mb-md-0">
+            <div class="search-wrapper">
+                <input type="text"
+                       class="form-control border-0 shadow-none"
+                       placeholder="Search Appliances...">
+            </div>
+        </div>
+
+        <!-- Icons -->
+        <div class="col-12 col-md-3">
+            <div class="header-icons d-flex justify-content-center justify-content-md-end gap-3">
+
+                <div class="icon-box">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+
+                <div class="icon-box">
+                   <a href="cartshow.html" style="text-decoration: none; color: black;">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span id="cart">0</span>
+</a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- Top Header End -->
+
+<!-- NAVBAR Start -->
+
+<div class="container-fluid">
+    <div class="row navbar-section align-items-center">
+
+        <!-- Categories Button -->
+        <div class="col-12 col-md-3 mb-2 mb-md-0">
+            <div class="categories-btn">
+                <i class="fa-solid fa-bars"></i>
+                <span>All Categories</span>
+            </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="col-12 col-md-6 mb-2 mb-md-0">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="shop.html">Shop</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+
+        <!-- Phone Button -->
+        <div class="col-12 col-md-3">
+            <div class="phone-btn">
+                <i class="fa-solid fa-mobile-screen"></i>
+                +0123 456 7890
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- NAVBAR End -->
+
+
+<!-- HERO HEADER SECTION -->
+
+<!-- slider start -->
+
+<div class="container-fluid p-0">
+  <section class="ftco-section">
+    <div class="container">
+      <div class="slider-hero">
+
+        <!-- Slider -->
+        <div class="featured-carousel owl-carousel">
+
+          <div class="item">
+            <div class="img"><img src="../images/ban6.png" style="height: 100%;" alt="">
+              <div class="text text-center">
+               
+              </div>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="img"><img src="../images/ban8.png" style="height: 100%;" alt="">
+              <div class="text text-center">
+               
+              </div>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="img"><img src="../images/ban7.png" style="height: 100%;" alt="">
+              <div class="text text-center">
+              
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Thumbnails -->
+        <ul class="thumbnail">
+          <li class="active" data-slide="0">
+            <img src="../images/ban6.png" class="img-fluid">
+          </li>
+          <li data-slide="1">
+            <img src="../images/ban8.png" class="img-fluid">
+          </li>
+          <li data-slide="2">
+            <img src="../images/ban7.png" class="img-fluid">
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- slider end -->
+
+
+  <!-- PROMO SECTION START -->
+
+<div class="container-fluid py-5">
+    <div class="row g-4">
+
+        <!-- Fridge Card -->
+        <div class="col-12 col-lg-6">
+            <div class="promo-card h-100 p-4 bg-light rounded-4">
+
+                <div class="row align-items-center">
+
+                    <div class="col-12 col-md-6 text-center text-md-start">
+                        <p class="mb-2">Find The Best Refrigerator For You!</p>
+                        <h2>Smart Fridge</h2>
+                        <div class="discount">
+                            <span>40%</span> Off
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 text-center">
+                        <img src="https://pngimg.com/uploads/refrigerator/refrigerator_PNG9056.png"
+                             class="img-fluid promo-img"
+                             alt="Fridge">
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Washing Machine Card -->
+        <div class="col-12 col-lg-6">
+            <div class="promo-card h-100 p-4 bg-light rounded-4">
+
+                <div class="row align-items-center">
+
+                    <div class="col-12 col-md-6 text-center text-md-start">
+                        <p class="mb-2">Find The Best Washing Machines!</p>
+                        <h2>Smart Washer</h2>
+                        <div class="discount">
+                            <span>20%</span> Off
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 text-center">
+                        <img src="https://pngimg.com/uploads/washing_machine/washing_machine_PNG15571.png"
+                             class="img-fluid promo-img"
+                             alt="Washing Machine">
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- PROMO SECTION END -->
+
+
+<section class="attentive-service">
+
+    <div class="service-heading">
+        <p>24/7 CUSTOMER SUPPORT</p>
+        <h2>ATTENTIVE SERVICE</h2>
+        <span>Have trouble using your product? Our service is available all year round.</span>
+    </div>
+
+    <div class="service-grid">
+
+        <!-- Card 1 -->
+        <div class="service-card">
+            <div class="service-overlay">
+                <h3>About Electro</h3>
+                <p>Top performer creating stylish and affordable appliances.</p>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card">
+            <div class="service-overlay">
+                <h3>Service & Support</h3>
+                <p>24/7 customer care, manuals, FAQs & spare parts.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer-section">
+
+  <div class="container">
+
+    <!-- TOP CONTACT BOXES -->
+    <div class="row g-4 mb-5">
+
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-box">
+          <div class="icon-circle">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <h3>Address</h3>
+          <p>123 Street New York, USA</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-box">
+          <div class="icon-circle">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <h3>Mail Us</h3>
+          <p>info@example.com</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-box">
+          <div class="icon-circle">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <h3>Telephone</h3>
+          <p>(+012) 3456 7890</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-box">
+          <div class="icon-circle">
+            <i class="fa-solid fa-fire"></i>
+          </div>
+          <h3>Yoursite@ex.com</h3>
+          <p>(+012) 3456 7890</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- FOOTER LINKS -->
+    <div class="row">
+
+      <div class="col-lg-3 mb-4">
+        <h2 class="footer-title">Newsletter</h2>
+
+        <p class="footer-text">
+          Dolor amet sit justo amet elitr clita ipsum elitr est.
+          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        </p>
+
+        <div class="newsletter-box">
+          <input type="email" placeholder="Enter your email">
+          <button>SignUp</button>
+        </div>
+      </div>
+
+      <div class="col-lg-3 mb-4">
+        <h2 class="footer-title">Customer Service</h2>
+
+        <ul class="footer-links">
+          <li><a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
+          <li><a href="about.html"><i class="fa-solid fa-angle-right"></i> About</a></li>
+          <li><a href="shop.html"><i class="fa-solid fa-angle-right"></i> Shop</a></li>
+          <li><a href="blog.html"><i class="fa-solid fa-angle-right"></i> Blog</a></li>
+          <li><a href="home.html"><i class="fa-solid fa-angle-right"></i> home</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 mb-4">
+        <h2 class="footer-title">Information</h2>
+
+        <ul class="footer-links">
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Delivery Information</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Privacy Policy</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Terms & Conditions</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Warranty</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 mb-4">
+        <h2 class="footer-title">Extras</h2>
+
+        <ul class="footer-links">
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Brands</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Gift Vouchers</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Affiliates</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Wishlist</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Track Your Order</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="copyright text-center">
+    © Your Site Name, All Rights Reserved
+  </div>
+
+</footer>
+
+<!-- SCROLL TOP -->
+<a href="#" class="scroll-top">
+  <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+ <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+  <script src="../assets/slider/js/jquery.min.js"></script>
+    <script src="../assets/slider/js/popper.js"></script>
+    <script src="../assets/slider/js/bootstrap.min.js"></script>
+    <script src="../assets/slider/js/owl.carousel.min.js"></script>
+    <script src="../assets/slider/js/main.js"></script>
+
+    
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Owl Carousel JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+<script>
+  var owl = $('.featured-carousel');
+
+  owl.owlCarousel({
+    loop: true,
+    margin: 0,
+    nav: true,
+    dots: false,
+    items: 1,
+    autoplay: true,
+    autoplayTimeout: 4000,
+    smartSpeed: 800
+  });
+
+  // Thumbnail click
+  $('.thumbnail li').click(function() {
+    var slideIndex = $(this).data('slide');
+    owl.trigger('to.owl.carousel', [slideIndex, 500]);
+
+    $('.thumbnail li').removeClass('active');
+    $(this).addClass('active');
+  });
+
+  // Sync active thumbnail
+  owl.on('changed.owl.carousel', function(event) {
+    var index = event.item.index - 2;
+    var count = event.item.count;
+
+    if (index >= count) index = 0;
+    if (index < 0) index = count - 1;
+
+    $('.thumbnail li').removeClass('active');
+    $('.thumbnail li').eq(index).addClass('active');
+  });
+</script>
+</body>
+</html>

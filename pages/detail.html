@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="../assets/CSS/shop.css">
+<style>
+    body{
+    background: #f5f7fa;
+}
+
+
+
+
+.container-fluid{
+    background:#fff;
+}
+
+/* Logo */
+.logo-img{
+    width:150px;
+   margin-right: 66px;
+    height:auto;
+}
+
+.logo-text h1{
+    margin:0;
+    font-size:28px;
+    font-weight:600;
+    color:#222;
+}
+
+.logo-text p{
+    margin:0;
+    font-size:13px;
+    color:#777;
+    font-weight:500;
+}
+
+/* Search */
+.search-wrapper{
+    border:2px solid #eee;
+    border-radius:50px;
+    background:#fff;
+    padding:8px 15px;
+}
+
+.search-wrapper input{
+    font-size:15px;
+    background:transparent;
+}
+
+/* Icons */
+.header-icons{
+    align-items:center;
+}
+
+.icon-box{
+    width:50px;
+    height:50px;
+    border:1px solid #ddd;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.icon-box:hover{
+    background:#ff6600;
+    color:#fff;
+    border-color:#ff6600;
+}
+
+.icon-box i{
+    font-size:18px;
+}
+
+/* Tablet */
+@media (max-width:991px){
+
+    .logo-text h1{
+        font-size:24px;
+    }
+
+    .logo-img{
+        max-width:100px;
+    }
+}
+
+/* Mobile */
+@media (max-width:767px){
+
+    .logo-img{
+        max-width:80px;
+        margin:auto;
+        display:block;
+    }
+
+    .logo-text{
+        text-align:left;
+    }
+
+    .logo-text h1{
+        font-size:20px;
+    }
+
+    .logo-text p{
+        font-size:11px;
+    }
+
+    .search-wrapper{
+        margin-top:10px;
+    }
+
+    .header-icons{
+        margin-top:15px;
+        justify-content:center !important;
+    }
+
+    .icon-box{
+        width:42px;
+        height:42px;
+    }
+
+    .icon-box i{
+        font-size:16px;
+    }
+}
+
+/* Extra Small Devices */
+@media (max-width:480px){
+
+    .logo-text h1{
+        font-size:18px;
+    }
+
+    .logo-text p{
+        font-size:10px;
+    }
+
+    .search-wrapper input{
+        font-size:13px;
+    }
+}
+
+.product-img{
+    max-height: 450px;
+    width: 70%;
+    transition: 0.4s;
+}
+
+.product-img:hover{
+    transform: scale(1.05);
+}
+
+.qty-btn{
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.minus-btn{
+    background: #ffebee;
+    color: #d50000;
+}
+
+.plus-btn{
+    background: #e8f5e9;
+    color: #00c853;
+}
+
+.qty-btn:hover{
+    transform: scale(1.1);
+}
+
+.cart-btn{
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    background: linear-gradient(135deg,#00c853,#00e676);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cart-btn:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,200,83,0.3);
+}
+</style>
+</head>
+<body>
+      <!-- Top Header Start -->
+
+<div class="container-fluid py-3">
+    <div class="row align-items-center">
+
+        <!-- Logo Section -->
+        <div class="col-12 col-md-3 mb-3 mb-md-0">
+            <div class="row align-items-center text-center text-md-start">
+
+                <div class="col-10 col-md-10">
+                    <img  src="../images/logo 4.png"
+                         alt="Logo"
+                         class="img-fluid logo-img logo-icon">
+                </div>
+
+                
+
+            </div>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="col-12 col-md-6 mb-3 mb-md-0">
+            <div class="search-wrapper">
+                <input type="text"
+                       class="form-control border-0 shadow-none"
+                       placeholder="Search Appliances...">
+            </div>
+        </div>
+
+        <!-- Icons -->
+        <div class="col-12 col-md-3">
+            <div class="header-icons d-flex justify-content-center justify-content-md-end gap-3">
+
+                <div class="icon-box">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+
+                <div class="icon-box">
+                   <a href="cartshow.html" style="text-decoration: none; color: black;">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span id="cart">0</span>
+</a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- Top Header End -->
+
+<!-- NAVBAR Start -->
+
+<div class="container-fluid">
+    <div class="row navbar-section align-items-center">
+
+        <!-- Categories Button -->
+        <div class="col-12 col-md-3 mb-2 mb-md-0">
+            <div class="categories-btn">
+                <i class="fa-solid fa-bars"></i>
+                <span>All Categories</span>
+            </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="col-12 col-md-6 mb-2 mb-md-0">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="shop.html">Shop</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+
+        <!-- Phone Button -->
+        <div class="col-12 col-md-3">
+            <div class="phone-btn">
+                <i class="fa-solid fa-mobile-screen"></i>
+                +0123 456 7890
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- NAVBAR End -->
+
+<div class="container mt-5 mb-5">
+    <div class="row" id="row">
+
+    </div>
+</div>
+
+
+
+
+
+<footer class="footer-section mt-5">
+
+  <div class="container">
+
+    <!-- TOP CONTACT BOXES -->
+    <div class="row g-4 mb-5">
+
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-box">
+          <div class="icon-circle">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <h3>Address</h3>
+          <p>123 Street New York, USA</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-box">
+          <div class="icon-circle">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <h3>Mail Us</h3>
+          <p>info@example.com</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-box">
+          <div class="icon-circle">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <h3>Telephone</h3>
+          <p>(+012) 3456 7890</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-box">
+          <div class="icon-circle">
+            <i class="fa-solid fa-fire"></i>
+          </div>
+          <h3>Yoursite@ex.com</h3>
+          <p>(+012) 3456 7890</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- FOOTER LINKS -->
+    <div class="row">
+
+      <div class="col-lg-3 mb-4">
+        <h2 class="footer-title">Newsletter</h2>
+
+        <p class="footer-text">
+          Dolor amet sit justo amet elitr clita ipsum elitr est.
+          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        </p>
+
+        <div class="newsletter-box">
+          <input type="email" placeholder="Enter your email">
+          <button>SignUp</button>
+        </div>
+      </div>
+
+      <div class="col-lg-3 mb-4">
+        <h2 class="footer-title">Customer Service</h2>
+
+        <ul class="footer-links">
+         <li><a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
+          <li><a href="about.html"><i class="fa-solid fa-angle-right"></i> About</a></li>
+          <li><a href="shop.html"><i class="fa-solid fa-angle-right"></i> Shop</a></li>
+          <li><a href="blog.html"><i class="fa-solid fa-angle-right"></i> Blog</a></li>
+          <li><a href="home.html"><i class="fa-solid fa-angle-right"></i> home</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 mb-4">
+        <h2 class="footer-title">Information</h2>
+
+        <ul class="footer-links">
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Delivery Information</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Privacy Policy</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Terms & Conditions</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Warranty</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 mb-4">
+        <h2 class="footer-title">Extras</h2>
+
+        <ul class="footer-links">
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Brands</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Gift Vouchers</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Affiliates</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Wishlist</a></li>
+          <li><a href="#"><i class="fa-solid fa-angle-right"></i> Track Your Order</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+ 
+
+  <!-- COPYRIGHT -->
+  <div class="copyright text-center">
+    © Your Site Name, All Rights Reserved
+  </div>
+
+</footer>
+
+<!-- SCROLL TOP -->
+<a href="#" class="scroll-top">
+  <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+
+    <script src="../assets/JS/detail.js"></script>
+</body>
+</html>
